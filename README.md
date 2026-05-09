@@ -323,3 +323,45 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ---
 
 <p align="center">Built with Python, scikit-learn, and FastAPI</p>
+
+---
+
+<!-- showcase:start -->
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Synthetic Data Generator] --> B[Feature Engineering Pipeline]
+    B --> B1[PropertyAge]
+    B --> B2[LogTransform]
+    B --> B3[InteractionFeatures]
+    B --> C{Model}
+    C --> C1[Gradient Boosting]
+    C --> C2[Random Forest]
+    C1 & C2 --> D[5-fold Cross-Validation]
+    D --> E[Joblib Persistence]
+    E --> F[FastAPI Service]
+    F --> G[/predict/]
+    F --> H[/predict/batch/]
+```
+
+## Test Results
+
+![Test results](docs/test_results.png)
+
+**79 passing**, **0 failing**, **0 skipped** (total 79, framework: pytest)
+
+## References & Further Reading
+
+- Friedman, J. H. (2001). *Greedy function approximation: A gradient boosting machine.* Annals of Statistics, 29(5), 1189-1232. [↗](https://projecteuclid.org/euclid.aos/1013203451)
+- Breiman, L. (2001). *Random Forests.* Machine Learning, 45(1), 5-32. [↗](https://link.springer.com/article/10.1023/A:1010933404324)
+- Pedregosa et al. (2011). *Scikit-learn: Machine Learning in Python.* JMLR 12, 2825-2830. [↗](https://jmlr.org/papers/v12/pedregosa11a.html)
+
+## Author
+
+**Manikanta Reddy Mandadhi** — Senior Data Scientist (RAG / Agentic AI)
+
+GitHub: [@Mani9006](https://github.com/Mani9006/ml-real-estate-predictor) · LinkedIn: [reddy1999](https://www.linkedin.com/in/reddy1999) · Portfolio: [manikantabio.com](https://www.manikantabio.com)
+
+<!-- showcase:end -->

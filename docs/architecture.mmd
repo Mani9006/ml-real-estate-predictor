@@ -1,0 +1,13 @@
+flowchart LR
+    A[Synthetic Data Generator] --> B[Feature Engineering Pipeline]
+    B --> B1[PropertyAge]
+    B --> B2[LogTransform]
+    B --> B3[InteractionFeatures]
+    B --> C{Model}
+    C --> C1[Gradient Boosting]
+    C --> C2[Random Forest]
+    C1 & C2 --> D[5-fold Cross-Validation]
+    D --> E[Joblib Persistence]
+    E --> F[FastAPI Service]
+    F --> G[/predict/]
+    F --> H[/predict/batch/]
