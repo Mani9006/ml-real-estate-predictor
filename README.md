@@ -328,6 +328,20 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 <!-- showcase:start -->
 
+## Research Report
+
+**Hedonic Price Estimation for Residential Real Estate**
+
+_An ensemble regression study on the Ames housing dataset with calibrated uncertainty intervals_
+
+A self-contained research-grade report (Abstract, Introduction, Research Problem, Research Questions, Literature Review, Research Method, Data Description, Analysis, Discussion, Conclusion, Future Work, References) is published with this repository.
+
+[Read the full report (PDF)](docs/research_report.pdf)
+
+**Keywords:** real estate valuation, hedonic regression, gradient boosting, prediction intervals, FastAPI
+
+![Research metrics](docs/research_metrics.png)
+
 ## Architecture
 
 ```mermaid
